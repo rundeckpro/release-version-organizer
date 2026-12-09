@@ -1,0 +1,51 @@
+{
+    "versionNumber": "6.4.0",
+    "packageType": "enterprise",
+    "releaseDate": "20261209",
+    "installs": [
+        {
+            "name": "centos",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeckpro/packages/rpm_any/rpm_any/rundeckpro-enterprise-6.4.0.20261209-1.noarch.rpm/download.rpm?distro_version_id=227",
+            "sha256": "5fc07c6e855cbe720120c8465b29b3c0ecbcf38aa92cb1cc85ba6e18fe7134e1"
+        },
+        {
+            "name": "docker",
+            "downloadUrl": "docker pull rundeckpro/enterprise:6.4.0"
+        },
+        {
+            "name": "debian",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeckpro/packages/any/any/rundeckpro-enterprise_6.4.0.20261209-1_all.deb/download.deb?distro_version_id=35",
+            "sha256": "36353289fbac721a11efb83d15f0df2cfea14af30c3ddd22c49e7cf99adc88f8"
+        },
+        {
+            "name": "fedora",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeckpro/packages/rpm_any/rpm_any/rundeckpro-enterprise-6.4.0.20261209-1.noarch.rpm/download.rpm?distro_version_id=227",
+            "sha256": "5fc07c6e855cbe720120c8465b29b3c0ecbcf38aa92cb1cc85ba6e18fe7134e1"
+        },
+        {
+            "name": "redhat",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeckpro/packages/rpm_any/rpm_any/rundeckpro-enterprise-6.4.0.20261209-1.noarch.rpm/download.rpm?distro_version_id=227",
+            "sha256": "5fc07c6e855cbe720120c8465b29b3c0ecbcf38aa92cb1cc85ba6e18fe7134e1"
+        },
+        {
+            "name": "rpm",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeckpro/packages/rpm_any/rpm_any/rundeckpro-enterprise-6.4.0.20261209-1.noarch.rpm/download.rpm?distro_version_id=227",
+            "sha256": "5fc07c6e855cbe720120c8465b29b3c0ecbcf38aa92cb1cc85ba6e18fe7134e1"
+        },
+        {
+            "name": "windows",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeckpro/packages/java/com.rundeck.enterprise/rundeckpro-enterprise-6.4.0-20261209.war/artifacts/rundeckpro-enterprise-6.4.0-20261209.war/download?distro_version_id=167",
+            "sha256": "5974421daafb0a1e5d0447367fa26920dbb70e1ab6763e144f4913811b6f1daf"
+        },
+        {
+            "name": "ubuntu",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeckpro/packages/any/any/rundeckpro-enterprise_6.4.0.20261209-1_all.deb/download.deb?distro_version_id=35",
+            "sha256": "36353289fbac721a11efb83d15f0df2cfea14af30c3ddd22c49e7cf99adc88f8"
+        },
+        {
+            "name": "java",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeckpro/packages/java/com.rundeck.enterprise/rundeckpro-enterprise-6.4.0-20261209.war/artifacts/rundeckpro-enterprise-6.4.0-20261209.war/download?distro_version_id=167",
+            "sha256": "5974421daafb0a1e5d0447367fa26920dbb70e1ab6763e144f4913811b6f1daf"
+        }
+    ]
+}
