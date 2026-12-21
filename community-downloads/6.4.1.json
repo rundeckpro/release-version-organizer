@@ -1,0 +1,51 @@
+{
+    "versionNumber": "6.4.1",
+    "packageType": "community",
+    "releaseDate": "20261221",
+    "installs": [
+        {
+            "name": "centos",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeck/packages/rpm_any/rpm_any/rundeck-6.4.1.20261221-1.noarch.rpm/download.rpm?distro_version_id=227",
+            "sha256": "419685752ad33e51c0cc2dbbfabc1daabe3bc5a2db00f37a33514cf68fac4f29"
+        },
+        {
+            "name": "docker",
+            "downloadUrl": "docker pull rundeck/rundeck:6.4.1"
+        },
+        {
+            "name": "debian",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeck/packages/any/any/rundeck_6.4.1.20261221-1_all.deb/download.deb?distro_version_id=35",
+            "sha256": "190db7eb461256b62cb68ef33e99c4a707f855f3b1329865a056cb5ace054784"
+        },
+        {
+            "name": "fedora",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeck/packages/rpm_any/rpm_any/rundeck-6.4.1.20261221-1.noarch.rpm/download.rpm?distro_version_id=227",
+            "sha256": "419685752ad33e51c0cc2dbbfabc1daabe3bc5a2db00f37a33514cf68fac4f29"
+        },
+        {
+            "name": "redhat",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeck/packages/rpm_any/rpm_any/rundeck-6.4.1.20261221-1.noarch.rpm/download.rpm?distro_version_id=227",
+            "sha256": "419685752ad33e51c0cc2dbbfabc1daabe3bc5a2db00f37a33514cf68fac4f29"
+        },
+        {
+            "name": "rpm",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeck/packages/rpm_any/rpm_any/rundeck-6.4.1.20261221-1.noarch.rpm/download.rpm?distro_version_id=227",
+            "sha256": "419685752ad33e51c0cc2dbbfabc1daabe3bc5a2db00f37a33514cf68fac4f29"
+        },
+        {
+            "name": "windows",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeck/packages/java/org.rundeck/rundeck-6.4.1-20261221.war/artifacts/rundeck-6.4.1-20261221.war/download?distro_version_id=167",
+            "sha256": "4f06df058ff29147a5678df4fe99c68c709336d499a2db2f0d8a538c2f07e744"
+        },
+        {
+            "name": "ubuntu",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeck/packages/any/any/rundeck_6.4.1.20261221-1_all.deb/download.deb?distro_version_id=35",
+            "sha256": "190db7eb461256b62cb68ef33e99c4a707f855f3b1329865a056cb5ace054784"
+        },
+        {
+            "name": "java",
+            "downloadUrl": "https://packagecloud.io/pagerduty/rundeck/packages/java/org.rundeck/rundeck-6.4.1-20261221.war/artifacts/rundeck-6.4.1-20261221.war/download?distro_version_id=167",
+            "sha256": "4f06df058ff29147a5678df4fe99c68c709336d499a2db2f0d8a538c2f07e744"
+        }
+    ]
+}
