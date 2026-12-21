@@ -1,6 +1,10 @@
 {
   "versions": [
     {
+      "version_number": "6.4.1",
+      "release_date": "20261221"
+    },
+    {
       "version_number": "6.4.0",
       "release_date": "20261209"
     },
